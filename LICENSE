@@ -1,0 +1,18 @@
+DMRealm package importer for Foundry VTT
+Copyright (c) 2026 DMRealm. All rights reserved.
+
+This module is proprietary software. You may install it and use it, free of
+charge, in your own Foundry VTT installations to import packages exported from
+DMRealm. You may not copy, modify, redistribute, sublicense or sell it, or use
+any part of it in another product, except where applicable law allows it or
+DMRealm has given written permission.
+
+The module is provided "as is", without warranty of any kind, express or
+implied. To the extent the law allows, DMRealm is not liable for any claim,
+damages or other liability arising from the module or its use.
+
+Content you import with this module (maps, art, sounds, text and game data)
+keeps its own licence and credits, which travel with each exported package.
+
+Foundry VTT is a product of Foundry Gaming LLC. This module is not made,
+endorsed or verified by Foundry Gaming LLC.
